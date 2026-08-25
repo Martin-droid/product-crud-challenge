@@ -1,0 +1,23 @@
+{
+  "name": "product-crud-challenge",
+  "version": "1.0.0",
+  "description": "Product CRUD implemented twice — once against MongoDB via Mongoose, once against MySQL via mysql2 with parameterized queries — behind a matching JSON API shape.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test \"test/**/*.test.js\""
+  },
+  "keywords": ["mongodb", "mysql", "mongoose", "mysql2", "crud"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongoose": "^9.9.3",
+    "mysql2": "^3.24.2"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^11.2.0",
+    "supertest": "^7.2.2"
+  }
+}
